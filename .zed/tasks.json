@@ -1,0 +1,7 @@
+[
+  {
+    "label": "yes",
+    "command": "qs",
+    "args": ["-p", "."],
+  },
+]
